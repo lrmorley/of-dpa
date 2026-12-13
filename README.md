@@ -11,6 +11,8 @@ component that implements an adaptation layer between OpenFlow and the
 Broadcom Silicon SDK. OF-DPA enables scalable implementation of OpenFlow 1.3
 on Broadcom switch devices
 
+Important changes for Openflow
+
 Documentation
 =============
 
